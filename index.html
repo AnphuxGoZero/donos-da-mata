@@ -2841,7 +2841,7 @@ function fundoMenu(cena='inicio'){
 }
 // cada cena tem seu ponto de interesse (torre, pavilhão, monólito): é ele que fica à vista quando a tela corta os lados
 const poeArte=(el,cena)=>{try{el.style.setProperty('--fundoMenu',`url(${fundoMenu(cena)})`);el.style.setProperty('--fundoX',{inicio:'50%',batalha:'46%',carregar:'30%'}[cena]);el.dataset.cena=cena;el.classList.add('arte');}catch(e){}};
-const VERSAO='2.74'; // aumentar 0.01 a cada atualização publicada
+const VERSAO='2.75'; // aumentar 0.01 a cada atualização publicada
 // tela inicial: menu principal (Jogar/Continuar a campanha, Fases e Batalha Livre, que reúne a nova batalha e as salvas)
 // inicio = aberta ao abrir o jogo (ou no fim da partida): sem partida para voltar, "Continuar" começa a próxima fase
 function abreConfig(inicio=false){
@@ -2987,7 +2987,7 @@ const AVISOS_F1={
   // falas: cada linha é dita por um camponês (rosto sorteado, um diferente por linha)
   // abertura em dois tempos: o camponês dá o alarme com a câmera nos Filhotes; no seu castelo, o soldado pede ajuda
   intro1:{tit:'Fase 1 · O Bando Infernal',falas:['Dois filhotes infernais invadiram o vale!'],bt:'Continuar'},
-  intro2:{falas:[{quem:'soldado',txt:'Mande ajuda antes que destruam todas as vilas!'}],bt:'Começar'},
+  intro2:{falas:[{quem:'soldado',txt:'Mande ajuda antes que destruam todas as vilas!'},{quem:'img',esp:'fogueira'},{quem:'soldado',txt:'Use a Fogueira Arcana!'}],bt:'Começar'}, // a Fogueira em destaque entre as falas
   vila:{falas:['Uma vila caiu!','Não sobrou ninguém pra contar a história.']},
   campones:{falas:['Um camponês morreu, rápido! Precisamos de ajuda!']},
   resistiu:{falas:['Meu coração bate como um caroço de abacate!']},
